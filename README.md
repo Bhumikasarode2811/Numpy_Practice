@@ -31,12 +31,12 @@ I have solved 40 basic to intermediate NumPy questions and completed an addition
 - Anaconda
 
 
-## 🎯 Learning Objective
+##  Learning Objective
 
 The main objective of this practice is to understand NumPy arrays, perform numerical operations efficiently, and build a strong foundation for Data Science, Data Analytics, and Machine Learning.
 
-## 👩‍💻 Author
+##  Author
 
 Bhumika Sarode
 
-**Learning | Practicing | Growing in Data Science 🚀**
+
